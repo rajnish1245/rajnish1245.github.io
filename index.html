@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rajnish Kumar | Data Analyst &amp; Business Analyst</title>
+<meta name="description" content="Portfolio of Rajnish Kumar, an aspiring Data Analyst and Business Analyst skilled in Python, SQL, Power BI and Excel.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#home">Rajnish<span>.K</span></a>
+    <ul id="menu">
+      <li><a href="#about">Summary</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#activities">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="tools">
+      <button class="iconbtn" id="themeBtn" aria-label="Toggle light and dark theme">☀</button>
+      <button class="iconbtn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home" style="padding:0">
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <span class="hello"><i class="dot"></i> Open to Data &amp; Business Analyst roles</span>
+      <h1>Hi, I'm <span class="grad">Rajnish Kumar</span></h1>
+      <div class="typed"><span id="typed"></span><span class="caret"></span></div>
+      <p class="lead">I turn raw data into meaningful insights with Python, SQL, Power BI and Excel, so teams can make confident, data-driven decisions.</p>
+      <div class="btns">
+        <a class="btn primary" href="#projects">View my work →</a>
+        <a class="btn" href="#contact">Get in touch</a>
+        <a class="btn" href="https://github.com/rajnish1245" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://leetcode.com/u/Rajnish_kumar44/" target="_blank" rel="noopener">LeetCode</a>
+        <a class="btn" href="https://www.codechef.com/users/rajnishkumar94" target="_blank" rel="noopener">CodeChef</a>
+      </div>
+    </div>
+    <div class="scrollhint">scroll ↓</div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="kicker reveal">Summary</div>
+      <h2 class="reveal">Summary</h2>
+      <div class="about">
+        <div class="card reveal">
+          <p style="margin-top:0">I'm an aspiring Data Analyst and Business Analyst with practical knowledge of Python, SQL, Power BI and Excel.</p>
+          <p>I'm skilled in data cleaning, exploratory data analysis, statistical analysis and dashboard development, and I enjoy turning raw data into meaningful insights that support data-driven decision-making.</p>
+          <p style="margin-bottom:0">Outside of analytics, I've organized multiple technical and cultural events as a core committee member, leading volunteer teams and managing stakeholder communication.</p>
+        </div>
+        <div class="stats reveal">
+          <div class="stat"><b data-count="15375">0</b><span>URLs processed across 6 flagship properties</span></div>
+          <div class="stat"><b data-count="31643" data-suffix="+">0</b><span>URLs turned into insights in Power BI</span></div>
+          <div class="stat"><b data-count="15" data-suffix="%">0</b><span>revenue growth from sales analysis</span></div>
+          <div class="stat"><b data-count="90" data-suffix="%+">0</b><span>predictive accuracy in forecasting</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="alt">
+    <div class="wrap">
+      <div class="kicker reveal">Work Experience</div>
+      <h2 class="reveal">Work Experience</h2>
+      <div class="timeline">
+        <div class="tl reveal">
+          <div class="card hover">
+            <div class="row"><h3>Analyst</h3><span class="date">Jun 2025 – Present</span></div>
+            <div class="sub">Ip House</div>
+            <div class="tags"><span class="tag">Excel</span><span class="tag">Power BI</span><span class="tag">Pivot Tables</span><span class="tag">Data Validation</span></div>
+            <details open>
+              <summary>Highlights</summary>
+              <ul class="tight">
+                <li><b>Advanced Data Analytics (Excel):</b> Used LOOKUP, Index-Match, Pivot Tables and data validation techniques to clean, analyze and manage large datasets, successfully processing 15,375 targeted URLs across 6 flagship properties.</li>
+                <li><b>Data Modeling &amp; Visualization (Power BI):</b> Developed interactive dashboards to monitor global infringement discovery, multilingual scanning and URL neutralization, converting 31,643+ URLs into actionable insights for management.</li>
+              </ul>
+            </details>
+          </div>
+        </div>
+        <div class="tl reveal">
+          <div class="card hover">
+            <div class="row"><h3>Summer Research Intern</h3><span class="date">Jun 2024 – Jul 2024</span></div>
+            <div class="sub">NIT, Durgapur</div>
+            <div class="tags"><span class="tag">Databases</span><span class="tag">Schema Design</span><span class="tag">Query Automation</span></div>
+            <details>
+              <summary>Highlights</summary>
+              <ul class="tight">
+                <li>Designed and implemented storage frameworks for query prompts to optimize database operations.</li>
+                <li>Developed database schema generation techniques based on input prompts, enhancing query automation.</li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="kicker reveal">Projects</div>
+      <h2 class="reveal">Projects</h2>
+      <div class="filters reveal" id="filters">
+        <button class="chip on" data-f="all">All</button>
+        <button class="chip" data-f="python">Python</button>
+        <button class="chip" data-f="sql">SQL</button>
+        <button class="chip" data-f="powerbi">Power BI</button>
+        <button class="chip" data-f="excel">Excel</button>
+      </div>
+      <div class="grid" id="projGrid">
+        <article class="card proj reveal" data-cat="python sql powerbi">
+          <span class="num">01</span>
+          <h3>Sales Insight Data Analysis</h3>
+          <p>Sales analysis, customer segmentation and forecasting using Python, SQL and Power BI, delivering 15% revenue growth and 90%+ predictive accuracy to improve inventory and business decisions.</p>
+          <p>Implemented moving averages, risk indicators and time-series evaluation metrics to build clear visual dashboards for tracking market fluctuations.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">Time Series</span></div>
+        </article>
+        <article class="card proj reveal" data-cat="sql">
+          <span class="num">02</span>
+          <h3>Instagram Clone: SQL Database Design &amp; Analytics</h3>
+          <p>A database-design and SQL-analysis project that simulates the backend data model of a social media platform.</p>
+          <p>It creates the tables and relationships, loads sample data, then applies SQL queries to answer real-world analytical questions.</p>
+          <div class="tags"><span class="tag">MySQL</span><span class="tag">ER Diagrams</span><span class="tag">SQL Queries</span></div>
+          <a class="more" href="https://github.com/rajnish1245/Instagram_clone_Database" target="_blank" rel="noopener">View on GitHub →</a>
+        </article>
+        <article class="card proj reveal" data-cat="excel">
+          <span class="num">03</span>
+          <h3>Sales Company Performance Dashboard</h3>
+          <p>A complete dashboard built entirely in Microsoft Excel to analyze sales performance, profitability, regional and product performance, category contribution and overall business growth.</p>
+          <p>It turns raw sales data into business insights using Pivot Tables, Pivot Charts, Slicers, formulas and KPI cards.</p>
+          <div class="tags"><span class="tag">Excel</span><span class="tag">Pivot Charts</span><span class="tag">Slicers</span><span class="tag">KPI Cards</span></div>
+          <a class="more" href="https://github.com/rajnish1245/Sales-Company-Performance-Dashboard" target="_blank" rel="noopener">View on GitHub →</a>
+        </article>
+      </div>
+      <p class="reveal" style="margin-top:22px"><a href="https://github.com/rajnish1245?tab=repositories" target="_blank" rel="noopener"><b>See all repositories on GitHub →</b></a></p>
+    </div>
+  </section>
+
+  <section id="education" class="alt">
+    <div class="wrap">
+      <div class="kicker reveal">Education</div>
+      <h2 class="reveal">Education</h2>
+      <div class="card hover reveal">
+        <div class="row"><h3>B.Tech in Computer Science and Engineering</h3><span class="date">Oct 2021 – May 2025</span></div>
+        <div class="sub">Jaypee University of Engineering and Technology, Guna</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="kicker reveal">Skills</div>
+      <h2 class="reveal">Skills</h2>
+      <div class="skillgrid">
+        <div class="card hover reveal"><h3><i>💻</i> Programming Languages</h3><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span></div></div>
+        <div class="card hover reveal"><h3><i>🔍</i> Data Analysis &amp; EDA</h3><div class="tags"><span class="tag">Data Cleaning</span><span class="tag">Data Wrangling</span><span class="tag">Statistical Analysis</span></div></div>
+        <div class="card hover reveal"><h3><i>📊</i> Data Visualization</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">Excel Dashboards</span><span class="tag">KPI Reporting</span></div></div>
+        <div class="card hover reveal"><h3><i>🗄️</i> Databases</h3><div class="tags"><span class="tag">MySQL</span><span class="tag">DBMS</span><span class="tag">ER Diagrams</span><span class="tag">SQL Queries</span></div></div>
+        <div class="card hover reveal"><h3><i>🛠️</i> Tools &amp; Platforms</h3><div class="tags"><span class="tag">Jupyter Notebook</span><span class="tag">VS Code</span><span class="tag">Git</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="activities" class="alt">
+    <div class="wrap">
+      <div class="kicker reveal">Certifications &amp; Activities</div>
+      <h2 class="reveal">Certifications &amp; Activities</h2>
+      <div class="grid">
+        <div class="card hover reveal">
+          <div class="date">Certification · 2024</div>
+          <h3 style="margin:6px 0 4px">Explore Machine Learning Using Python</h3>
+          <div class="sub">Infosys Springboard</div>
+        </div>
+        <div class="card hover reveal">
+          <div class="date">Leadership &amp; Extracurriculars</div>
+          <h3 style="margin:6px 0 4px">Core Committee Member &amp; Organizer</h3>
+          <div class="sub">Organizer of multiple technical and cultural events. Led volunteer teams, coordinated event execution across departments, and managed event planning and stakeholder communication.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="kicker reveal">Contact</div>
+      <h2 class="reveal">Let's work together</h2>
+      <div class="contactgrid">
+        <div class="reveal">
+          <button class="clink" id="copyMail" type="button">
+            <span class="ic">✉</span>
+            <span><small>Email (click to copy)</small><strong id="mailText">kumarrajnishsingh1245@gmail.com</strong></span>
+          </button>
+          <a class="clink" href="tel:+919430263890"><span class="ic">📞</span><span><small>Phone</small><strong>9430263890</strong></span></a>
+          <a class="clink" href="https://www.linkedin.com/in/rajnishkumar94/" target="_blank" rel="noopener"><span class="ic">in</span><span><small>LinkedIn</small><strong>rajnishkumar94</strong></span></a>
+          <a class="clink" href="https://github.com/rajnish1245" target="_blank" rel="noopener"><span class="ic">⌥</span><span><small>GitHub</small><strong>rajnish1245</strong></span></a>
+          <a class="clink" href="https://leetcode.com/u/Rajnish_kumar44/" target="_blank" rel="noopener"><span class="ic">LC</span><span><small>LeetCode</small><strong>Rajnish_kumar44</strong></span></a>
+          <a class="clink" href="https://www.codechef.com/users/rajnishkumar94" target="_blank" rel="noopener"><span class="ic">CC</span><span><small>CodeChef</small><strong>rajnishkumar94</strong></span></a>
+        </div>
+        <form class="card reveal" id="contactForm">
+          <label for="n">Your name</label>
+          <input id="n" required placeholder="Jane Recruiter">
+          <label for="e">Your email</label>
+          <input id="e" type="email" required placeholder="jane@company.com">
+          <label for="m">Message</label>
+          <textarea id="m" required placeholder="Hi Rajnish, we'd like to talk about an analyst role..."></textarea>
+          <button class="btn primary" type="submit">Send message ✈</button>
+          <p class="note">This opens your email app with the message ready to send to me.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="yr">2026</span> Rajnish Kumar · Built with HTML, CSS &amp; JavaScript</footer>
+<button class="iconbtn" id="top" aria-label="Back to top">↑</button>
+<div id="toast" role="status"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
